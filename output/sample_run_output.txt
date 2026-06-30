@@ -1,0 +1,14 @@
+
+===== Cache Simulation Report =====
+Cache Size     : 1024 bytes
+Block Size     : 32 bytes
+Associativity  : 4-way Set Associative
+Number of Sets : 8
+Replacement    : LRU
+------------------------------------
+Total Accesses : 30
+Cache Hits     : 12
+Cache Misses   : 18
+Hit Rate       : 40.00 %
+Miss Rate      : 60.00 %
+====================================
